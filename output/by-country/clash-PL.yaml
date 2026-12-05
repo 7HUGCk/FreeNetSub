@@ -34,6 +34,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - n2Day
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - n2Day
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,6 +60,8 @@ proxy-groups:
   - 🇵🇱 PL 01 - n2Day
   - 🇵🇱 PL 02 - n2Day
   - 🇵🇱 PL 03 - n2Day
+  - 🇵🇱 PL 04 - n2Day
+  - 🇵🇱 PL 05 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -50,5 +70,7 @@ proxy-groups:
   - 🇵🇱 PL 01 - n2Day
   - 🇵🇱 PL 02 - n2Day
   - 🇵🇱 PL 03 - n2Day
+  - 🇵🇱 PL 04 - n2Day
+  - 🇵🇱 PL 05 - n2Day
 rules:
 - MATCH,PROXIES
