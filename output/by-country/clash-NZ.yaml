@@ -4,9 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇺 HU 01 - n2Day
+- name: 🇳🇿 NZ 01 - n2Day
   type: vmess
-  server: 212.11.29.35
+  server: 62.93.164.113
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 62.93.164.113
+- name: 🇳🇿 NZ 02 - n2Day
+  type: vmess
+  server: 62.93.164.113
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,9 +26,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇺 HU 02 - n2Day
+- name: 🇳🇿 NZ 03 - n2Day
   type: vmess
-  server: 212.11.29.35
+  server: 62.93.164.113
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,20 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 62.93.164.113
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇺 HU 01 - n2Day
-  - 🇭🇺 HU 02 - n2Day
+  - 🇳🇿 NZ 01 - n2Day
+  - 🇳🇿 NZ 02 - n2Day
+  - 🇳🇿 NZ 03 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇺 HU 01 - n2Day
-  - 🇭🇺 HU 02 - n2Day
+  - 🇳🇿 NZ 01 - n2Day
+  - 🇳🇿 NZ 02 - n2Day
+  - 🇳🇿 NZ 03 - n2Day
 rules:
 - MATCH,PROXIES
