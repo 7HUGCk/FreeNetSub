@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - n2Day
   type: vmess
-  server: 195.86.42.144
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 02 - n2Day
   type: vmess
-  server: 82.152.192.110
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,6 +37,160 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 04 - n2Day
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 05 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 06 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 07 - n2Day
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - n2Day
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - n2Day
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - n2Day
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - n2Day
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 12 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 13 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 14 - n2Day
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 15 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 16 - n2Day
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 17 - n2Day
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +199,20 @@ proxy-groups:
   - 🇧🇪 BE 01 - n2Day
   - 🇧🇪 BE 02 - n2Day
   - 🇧🇪 BE 03 - n2Day
+  - 🇧🇪 BE 04 - n2Day
+  - 🇧🇪 BE 05 - n2Day
+  - 🇧🇪 BE 06 - n2Day
+  - 🇧🇪 BE 07 - n2Day
+  - 🇧🇪 BE 08 - n2Day
+  - 🇧🇪 BE 09 - n2Day
+  - 🇧🇪 BE 10 - n2Day
+  - 🇧🇪 BE 11 - n2Day
+  - 🇧🇪 BE 12 - n2Day
+  - 🇧🇪 BE 13 - n2Day
+  - 🇧🇪 BE 14 - n2Day
+  - 🇧🇪 BE 15 - n2Day
+  - 🇧🇪 BE 16 - n2Day
+  - 🇧🇪 BE 17 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +221,19 @@ proxy-groups:
   - 🇧🇪 BE 01 - n2Day
   - 🇧🇪 BE 02 - n2Day
   - 🇧🇪 BE 03 - n2Day
+  - 🇧🇪 BE 04 - n2Day
+  - 🇧🇪 BE 05 - n2Day
+  - 🇧🇪 BE 06 - n2Day
+  - 🇧🇪 BE 07 - n2Day
+  - 🇧🇪 BE 08 - n2Day
+  - 🇧🇪 BE 09 - n2Day
+  - 🇧🇪 BE 10 - n2Day
+  - 🇧🇪 BE 11 - n2Day
+  - 🇧🇪 BE 12 - n2Day
+  - 🇧🇪 BE 13 - n2Day
+  - 🇧🇪 BE 14 - n2Day
+  - 🇧🇪 BE 15 - n2Day
+  - 🇧🇪 BE 16 - n2Day
+  - 🇧🇪 BE 17 - n2Day
 rules:
 - MATCH,PROXIES
