@@ -6,20 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 - n2Day",
-        "🇹🇲 TM 02 - n2Day",
-        "🇹🇲 TM 03 - n2Day",
-        "🇹🇲 TM 04 - n2Day"
+        "🇹🇲 TM 01 - n2Day"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 - n2Day",
-        "🇹🇲 TM 02 - n2Day",
-        "🇹🇲 TM 03 - n2Day",
-        "🇹🇲 TM 04 - n2Day"
+        "🇹🇲 TM 01 - n2Day"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -5,30 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - n2Day
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
 - name: 🇧🇪 BE 02 - n2Day
   type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇪 BE 03 - n2Day
-  type: vmess
-  server: 82.152.192.21
+  server: 82.152.192.183
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.21
+  servername: 82.152.192.183
+- name: 🇧🇪 BE 03 - n2Day
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇪 BE 04 - n2Day
   type: vmess
   server: 82.152.192.118
@@ -49,35 +41,17 @@ proxies:
   skip-cert-verify: true
   servername: 82.152.192.118
 - name: 🇧🇪 BE 05 - n2Day
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.31
 - name: 🇧🇪 BE 06 - n2Day
-  type: vmess
-  server: 188.191.111.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 07 - n2Day
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.161
-- name: 🇧🇪 BE 08 - n2Day
   type: vmess
   server: 195.86.42.144
   port: 1270
@@ -88,6 +62,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 07 - n2Day
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - n2Day
+  type: ss
+  server: 82.152.192.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇪 BE 09 - n2Day
   type: vmess
   server: 82.152.192.64
@@ -98,8 +90,37 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.64
 - name: 🇧🇪 BE 10 - n2Day
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.31
+- name: 🇧🇪 BE 11 - n2Day
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 12 - n2Day
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 13 - n2Day
   type: vmess
   server: 82.152.192.233
   port: 1270
@@ -109,17 +130,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.233
-- name: 🇧🇪 BE 11 - n2Day
+  servername: ''
+- name: 🇧🇪 BE 14 - n2Day
   type: ss
   server: 82.152.192.250
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 BE 12 - n2Day
+- name: 🇧🇪 BE 15 - n2Day
   type: vmess
-  server: 82.152.192.64
+  server: 82.152.192.21
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,17 +148,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 13 - n2Day
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 16 - n2Day
   type: ss
-  server: 82.152.192.154
+  server: 82.152.192.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 BE 14 - n2Day
+- name: 🇧🇪 BE 17 - n2Day
   type: vmess
-  server: 82.152.192.64
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 BE 18 - n2Day
+  type: vmess
+  server: 82.152.192.92
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -145,8 +177,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.64
-- name: 🇧🇪 BE 15 - n2Day
+  servername: 82.152.192.92
+- name: 🇧🇪 BE 19 - n2Day
   type: vmess
   server: 188.191.111.8
   port: 1270
@@ -157,14 +189,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 16 - n2Day
-  type: ss
-  server: 82.152.192.194
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 17 - n2Day
+- name: 🇧🇪 BE 20 - n2Day
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -175,6 +200,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 21 - n2Day
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 22 - n2Day
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.92
 proxy-groups:
 - name: PROXIES
   type: select
@@ -197,6 +244,11 @@ proxy-groups:
   - 🇧🇪 BE 15 - n2Day
   - 🇧🇪 BE 16 - n2Day
   - 🇧🇪 BE 17 - n2Day
+  - 🇧🇪 BE 18 - n2Day
+  - 🇧🇪 BE 19 - n2Day
+  - 🇧🇪 BE 20 - n2Day
+  - 🇧🇪 BE 21 - n2Day
+  - 🇧🇪 BE 22 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -219,5 +271,10 @@ proxy-groups:
   - 🇧🇪 BE 15 - n2Day
   - 🇧🇪 BE 16 - n2Day
   - 🇧🇪 BE 17 - n2Day
+  - 🇧🇪 BE 18 - n2Day
+  - 🇧🇪 BE 19 - n2Day
+  - 🇧🇪 BE 20 - n2Day
+  - 🇧🇪 BE 21 - n2Day
+  - 🇧🇪 BE 22 - n2Day
 rules:
 - MATCH,PROXIES
