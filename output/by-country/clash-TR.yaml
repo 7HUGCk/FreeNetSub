@@ -31,8 +31,41 @@ proxies:
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 04 - n2Day
   type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 05 - n2Day
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 06 - n2Day
+  type: vmess
   server: 168.222.66.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 07 - n2Day
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,6 +82,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - n2Day
   - 🇹🇷 土耳其 (Turkey) 03 - n2Day
   - 🇹🇷 土耳其 (Turkey) 04 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 05 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 06 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 07 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +94,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - n2Day
   - 🇹🇷 土耳其 (Turkey) 03 - n2Day
   - 🇹🇷 土耳其 (Turkey) 04 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 05 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 06 - n2Day
+  - 🇹🇷 土耳其 (Turkey) 07 - n2Day
 rules:
 - MATCH,PROXIES
