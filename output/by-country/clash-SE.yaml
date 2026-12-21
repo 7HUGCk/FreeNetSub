@@ -6,19 +6,12 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - n2Day
   type: ss
-  server: 151.247.88.54
+  server: 45.159.13.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 SE 02 - n2Day
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 03 - n2Day
   type: vmess
   server: 45.159.13.8
   port: 1270
@@ -29,7 +22,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 03 - n2Day
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇸🇪 SE 04 - n2Day
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 05 - n2Day
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 06 - n2Day
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 07 - n2Day
   type: vmess
   server: 151.247.88.8
   port: 1270
@@ -40,120 +65,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 05 - n2Day
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 06 - n2Day
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 07 - n2Day
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
 - name: 🇸🇪 SE 08 - n2Day
-  type: vmess
-  server: 151.247.88.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.42
-- name: 🇸🇪 SE 09 - n2Day
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 10 - n2Day
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - n2Day
-  type: vless
-  server: 212.189.119.153
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 12 - n2Day
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 13 - n2Day
-  type: vmess
-  server: 151.247.88.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.42
-- name: 🇸🇪 SE 14 - n2Day
-  type: vmess
-  server: 151.247.88.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 15 - n2Day
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 16 - n2Day
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 17 - n2Day
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -164,16 +76,47 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 18 - n2Day
-  type: vless
-  server: 78.232.5.178
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+- name: 🇸🇪 SE 09 - n2Day
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 10 - n2Day
+  type: vmess
+  server: 151.247.88.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 19 - n2Day
+  servername: None
+- name: 🇸🇪 SE 11 - n2Day
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.53
+- name: 🇸🇪 SE 12 - n2Day
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 13 - n2Day
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -184,6 +127,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 14 - n2Day
+  type: vmess
+  server: 151.247.88.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.51
+- name: 🇸🇪 SE 15 - n2Day
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 16 - n2Day
+  type: vmess
+  server: 151.247.88.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.78
+- name: 🇸🇪 SE 17 - n2Day
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 18 - n2Day
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 19 - n2Day
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.89
 - name: 🇸🇪 SE 20 - n2Day
   type: vmess
   server: 151.247.88.26
@@ -197,7 +206,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 21 - n2Day
   type: vmess
-  server: 151.247.88.87
+  server: 151.247.88.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -205,8 +214,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.247.88.51
 - name: 🇸🇪 SE 22 - n2Day
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
+- name: 🇸🇪 SE 23 - n2Day
   type: vmess
   server: 151.247.88.60
   port: 11371
@@ -217,55 +240,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 23 - n2Day
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 24 - n2Day
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 25 - n2Day
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 26 - n2Day
-  type: vless
-  server: 78.232.4.205
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 27 - n2Day
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -294,10 +268,6 @@ proxy-groups:
   - 🇸🇪 SE 21 - n2Day
   - 🇸🇪 SE 22 - n2Day
   - 🇸🇪 SE 23 - n2Day
-  - 🇸🇪 SE 24 - n2Day
-  - 🇸🇪 SE 25 - n2Day
-  - 🇸🇪 SE 26 - n2Day
-  - 🇸🇪 SE 27 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -326,9 +296,5 @@ proxy-groups:
   - 🇸🇪 SE 21 - n2Day
   - 🇸🇪 SE 22 - n2Day
   - 🇸🇪 SE 23 - n2Day
-  - 🇸🇪 SE 24 - n2Day
-  - 🇸🇪 SE 25 - n2Day
-  - 🇸🇪 SE 26 - n2Day
-  - 🇸🇪 SE 27 - n2Day
 rules:
 - MATCH,PROXIES
