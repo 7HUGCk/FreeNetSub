@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - n2Day
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇱🇺 LU 02 - n2Day
   type: vmess
   server: 158.173.198.8
@@ -28,6 +28,28 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 03 - n2Day
   type: vmess
+  server: 158.173.198.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 04 - n2Day
+  type: vmess
+  server: 158.173.198.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 05 - n2Day
+  type: vmess
   server: 158.173.198.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,7 +58,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 158.173.198.15
+- name: 🇱🇺 LU 06 - n2Day
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +78,9 @@ proxy-groups:
   - 🇱🇺 LU 01 - n2Day
   - 🇱🇺 LU 02 - n2Day
   - 🇱🇺 LU 03 - n2Day
+  - 🇱🇺 LU 04 - n2Day
+  - 🇱🇺 LU 05 - n2Day
+  - 🇱🇺 LU 06 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +89,8 @@ proxy-groups:
   - 🇱🇺 LU 01 - n2Day
   - 🇱🇺 LU 02 - n2Day
   - 🇱🇺 LU 03 - n2Day
+  - 🇱🇺 LU 04 - n2Day
+  - 🇱🇺 LU 05 - n2Day
+  - 🇱🇺 LU 06 - n2Day
 rules:
 - MATCH,PROXIES
