@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇴 NO 02 - n2Day
   type: ss
   server: 82.40.51.18
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇴 NO 04 - n2Day
   type: vmess
   server: 84.75.165.24
