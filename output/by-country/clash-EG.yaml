@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - n2Day
   type: vmess
-  server: 87.83.235.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇪🇬 EG 02 - n2Day
-  type: vmess
   server: 87.83.235.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇬 EG 03 - n2Day
+- name: 🇪🇬 EG 02 - n2Day
   type: vmess
   server: 87.83.235.17
   port: 1270
@@ -37,16 +26,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.83.235.17
-- name: 🇪🇬 EG 04 - n2Day
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇬 EG 05 - n2Day
+- name: 🇪🇬 EG 03 - n2Day
   type: vmess
-  server: 87.83.235.8
+  server: leviko-eg9074.shopingggg.ir
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -55,9 +37,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇪🇬 EG 04 - n2Day
+  type: vmess
+  server: 87.83.235.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 05 - n2Day
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇪🇬 EG 06 - n2Day
   type: vmess
-  server: leviko-eg9074.shopingggg.ir
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 07 - n2Day
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 08 - n2Day
+  type: vmess
+  server: 87.83.235.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -77,6 +99,8 @@ proxy-groups:
   - 🇪🇬 EG 04 - n2Day
   - 🇪🇬 EG 05 - n2Day
   - 🇪🇬 EG 06 - n2Day
+  - 🇪🇬 EG 07 - n2Day
+  - 🇪🇬 EG 08 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +112,7 @@ proxy-groups:
   - 🇪🇬 EG 04 - n2Day
   - 🇪🇬 EG 05 - n2Day
   - 🇪🇬 EG 06 - n2Day
+  - 🇪🇬 EG 07 - n2Day
+  - 🇪🇬 EG 08 - n2Day
 rules:
 - MATCH,PROXIES
