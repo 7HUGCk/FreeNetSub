@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - n2Day",
-        "🇭🇷 HR 02 - n2Day",
-        "🇭🇷 HR 03 - n2Day",
-        "🇭🇷 HR 04 - n2Day",
-        "🇭🇷 HR 05 - n2Day"
+        "🇭🇷 HR 01 - n2Day"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - n2Day",
-        "🇭🇷 HR 02 - n2Day",
-        "🇭🇷 HR 03 - n2Day",
-        "🇭🇷 HR 04 - n2Day",
-        "🇭🇷 HR 05 - n2Day"
+        "🇭🇷 HR 01 - n2Day"
       ],
       "url": "https://www.google.com/generate_204"
     },
