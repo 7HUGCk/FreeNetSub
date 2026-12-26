@@ -17,8 +17,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇧🇩 BD 02 - n2Day
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: 155.117.215.17
 - name: 🇧🇩 BD 05 - n2Day
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,15 +61,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇧🇩 BD 06 - n2Day
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 07 - n2Day
   type: vmess
   server: 155.117.215.8
@@ -92,17 +92,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 09 - n2Day
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -116,7 +105,6 @@ proxy-groups:
   - 🇧🇩 BD 06 - n2Day
   - 🇧🇩 BD 07 - n2Day
   - 🇧🇩 BD 08 - n2Day
-  - 🇧🇩 BD 09 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -130,6 +118,5 @@ proxy-groups:
   - 🇧🇩 BD 06 - n2Day
   - 🇧🇩 BD 07 - n2Day
   - 🇧🇩 BD 08 - n2Day
-  - 🇧🇩 BD 09 - n2Day
 rules:
 - MATCH,PROXIES
