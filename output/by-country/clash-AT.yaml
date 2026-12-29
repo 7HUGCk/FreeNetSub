@@ -24,18 +24,18 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 03 - n2Day
   type: vmess
-  server: 82.110.60.26
-  port: 1270
+  server: 82.110.60.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.26
+  servername: ''
 - name: 🇦🇹 AT 04 - n2Day
   type: vmess
-  server: 31.77.117.17
+  server: 82.110.60.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,7 +46,7 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 05 - n2Day
   type: vmess
-  server: 82.110.60.105
+  server: 154.47.19.226
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -57,8 +57,8 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 06 - n2Day
   type: vmess
-  server: 154.47.19.226
-  port: 11371
+  server: 31.77.117.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -82,7 +82,7 @@ proxies:
   udp: true
 - name: 🇦🇹 AT 09 - n2Day
   type: vmess
-  server: 82.110.60.89
+  server: 82.110.60.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -90,10 +90,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.60.26
 - name: 🇦🇹 AT 10 - n2Day
   type: vmess
-  server: 82.110.60.33
+  server: 82.110.60.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
