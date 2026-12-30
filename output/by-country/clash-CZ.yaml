@@ -5,14 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - n2Day
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: None
 - name: 🇨🇿 CZ 02 - n2Day
   type: vmess
   server: 91.146.124.8
@@ -25,73 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇿 CZ 03 - n2Day
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 04 - n2Day
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 05 - n2Day
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 06 - n2Day
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇿 CZ 07 - n2Day
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 08 - n2Day
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 09 - n2Day
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 10 - n2Day
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -106,13 +41,6 @@ proxy-groups:
   - 🇨🇿 CZ 01 - n2Day
   - 🇨🇿 CZ 02 - n2Day
   - 🇨🇿 CZ 03 - n2Day
-  - 🇨🇿 CZ 04 - n2Day
-  - 🇨🇿 CZ 05 - n2Day
-  - 🇨🇿 CZ 06 - n2Day
-  - 🇨🇿 CZ 07 - n2Day
-  - 🇨🇿 CZ 08 - n2Day
-  - 🇨🇿 CZ 09 - n2Day
-  - 🇨🇿 CZ 10 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -121,12 +49,5 @@ proxy-groups:
   - 🇨🇿 CZ 01 - n2Day
   - 🇨🇿 CZ 02 - n2Day
   - 🇨🇿 CZ 03 - n2Day
-  - 🇨🇿 CZ 04 - n2Day
-  - 🇨🇿 CZ 05 - n2Day
-  - 🇨🇿 CZ 06 - n2Day
-  - 🇨🇿 CZ 07 - n2Day
-  - 🇨🇿 CZ 08 - n2Day
-  - 🇨🇿 CZ 09 - n2Day
-  - 🇨🇿 CZ 10 - n2Day
 rules:
 - MATCH,PROXIES
