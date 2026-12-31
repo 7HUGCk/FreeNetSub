@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 31.77.118.17
 - name: 🇩🇰 DK 02 - n2Day
   type: vmess
   server: 31.77.118.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 31.77.118.17
+  servername: None
 - name: 🇩🇰 DK 05 - n2Day
   type: vmess
   server: 31.77.118.17
