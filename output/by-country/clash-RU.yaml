@@ -6,6 +6,18 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - n2Day
   type: vless
+  server: 94.228.173.228
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 02 - n2Day
+  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -18,13 +30,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 02 - n2Day
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 03 - n2Day
   type: ss
   server: 130.49.189.158
@@ -33,32 +38,11 @@ proxies:
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - n2Day
-  type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rockdash113.argonaft2.online
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-- name: 🇷🇺 俄罗斯 (Russia) 05 - n2Day
   type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 06 - n2Day
-  type: ss
-  server: 38.128.66.100
-  port: 19999
-  cipher: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
-  password: ''
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -69,8 +53,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - n2Day
   - 🇷🇺 俄罗斯 (Russia) 03 - n2Day
   - 🇷🇺 俄罗斯 (Russia) 04 - n2Day
-  - 🇷🇺 俄罗斯 (Russia) 05 - n2Day
-  - 🇷🇺 俄罗斯 (Russia) 06 - n2Day
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,7 +62,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - n2Day
   - 🇷🇺 俄罗斯 (Russia) 03 - n2Day
   - 🇷🇺 俄罗斯 (Russia) 04 - n2Day
-  - 🇷🇺 俄罗斯 (Russia) 05 - n2Day
-  - 🇷🇺 俄罗斯 (Russia) 06 - n2Day
 rules:
 - MATCH,PROXIES
